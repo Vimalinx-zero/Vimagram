@@ -128,7 +128,7 @@ export function registerVimalinxCli(params: {
           },
         });
 
-        logger.info?.(`Registered "${data.userId}" and updated config.`);
+        logger.info?.(`Registered "${registerData.userId}" and updated config.`);
         logger.info?.("Restart: openclaw gateway restart");
       },
     );
